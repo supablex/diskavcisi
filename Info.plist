@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>DiskAvcisi</string>
+<key>CFBundleIdentifier</key><string>com.gurayyilmaz.diskavcisi</string>
+<key>CFBundleName</key><string>Disk Avcısı</string>
+<key>CFBundleDisplayName</key><string>Disk Avcısı</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleIconFile</key><string>DiskAvcisi</string>
+<key>CFBundleDevelopmentRegion</key><string>tr</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDesktopFolderUsageDescription</key><string>Disk Avcısı, Masaüstündeki büyük dosyaları bulmak için erişim ister.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Disk Avcısı, Belgeler klasöründeki büyük dosyaları bulmak için erişim ister.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Disk Avcısı, İndirilenler klasöründeki büyük dosyaları bulmak için erişim ister.</string>
+<key>NSRemovableVolumesUsageDescription</key><string>Disk Avcısı, harici disklerdeki büyük dosyaları bulmak için erişim ister.</string>
+<key>NSNetworkVolumesUsageDescription</key><string>Disk Avcısı, ağ disklerindeki büyük dosyaları bulmak için erişim ister.</string>
+<key>NSAppleEventsUsageDescription</key><string>Disk Avcısı, Çöp Sepetini boşaltmak için Finder'ı kullanır.</string>
+</dict></plist>
